@@ -309,7 +309,6 @@ FinAI/
 ├── CONTRIBUTING.md      # Contribution guidelines
 ├── LICENSE              # Project license
 ├── CODE_OF_CONDUCT.md   # Code of conduct
-└── SECURITY.md          # Security policy
 ```
 
 ## 💻 Usage
@@ -433,7 +432,6 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 
 ## 🔒 Security
 
-For security concerns, please review our [Security Policy](./SECURITY.md) and report vulnerabilities responsibly.
 
 ## 📞 Contact
 
