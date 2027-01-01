@@ -1,40 +1,24 @@
-import type React from "react";
-import type { Metadata } from "next";
-import { Geist, Geist_Mono, Noto_Sans_Devanagari } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
-import "./globals.css";
-import { TranslationProvider } from "@/components/i18n/translation-provider";
-import NavbarWrapper from "@/components/nav/navbar-wrapper";
-
-const _geist = Geist({ subsets: ["latin"] });
-const _geistMono = Geist_Mono({ subsets: ["latin"] });
-const _devanagari = Noto_Sans_Devanagari({ subsets: ["latin", "devanagari"] });
+import "@fontsource/mukta/400.css"
+import "@fontsource/mukta/600.css"
+import "@fontsource/mukta/700.css"
+import "@fontsource/mukta/800.css"
+import "./globals.css"
+import type { Metadata, Viewport } from "next"
+import type { ReactNode } from "react"
+import { App } from "@/components/book.tsx"
 
 export const metadata: Metadata = {
-  title: "MoneyFyi - Personal Finance Management",
-  description: "AI-powered personal finance management application",
-  generator: "Next.js",
-  icons: {
-    icon: '/logo.png',
-  },
-};
+  title: "FinAI: know what you can spend today",
+  description: "Money planning for people whose pay changes every week. In English and Hindi.",
+}
+export const viewport: Viewport = { themeColor: "#ffffff" }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function Layout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
-      <body
-        className={`${_geist.className} ${_devanagari.className} font-sans antialiased`}
-      >
-        <TranslationProvider>
-          <NavbarWrapper />
-          {children}
-        </TranslationProvider>
-        <Analytics />
+      <body>
+        <App>{children}</App>
       </body>
     </html>
-  );
+  )
 }
