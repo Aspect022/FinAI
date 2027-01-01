@@ -2,6 +2,8 @@
 
 Money planning for people whose pay changes every week, such as delivery riders and day workers. In English and Hindi.
 
+[![Watch the demo](Docs/cover.webp)](https://github.com/Aspect022/FinAI/releases/tag/demo-video)
+
 **Try it: [moneyfyi.vercel.app](https://moneyfyi.vercel.app)** (there is a sample, so you do not have to type anything)
 
 Most budget apps expect one salary on the same day every month. FinAI starts from weeks that go up and down, and answers one question first: how much can I spend today and still pay every bill?
