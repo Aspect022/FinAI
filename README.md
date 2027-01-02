@@ -2,7 +2,7 @@
 
 Money planning for people whose pay changes every week, such as delivery riders and day workers. In English and Hindi.
 
-[![Watch the demo](Docs/cover.webp)](https://github.com/Aspect022/FinAI/releases/tag/demo-video)
+[![Watch the demo](Docs/cover.webp)](https://jayeshrl.vercel.app/projects?project=finai)
 
 **Try it: [moneyfyi.vercel.app](https://moneyfyi.vercel.app)** (there is a sample, so you do not have to type anything)
 
